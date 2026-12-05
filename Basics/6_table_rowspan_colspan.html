@@ -1,133 +1,213 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Colspan & Rowspan</title>
     <style>
-        table,td ,th {
-            border: 1px solid black;
-            border-collapse: collapse;
-            text-align: center;
-            /* caption-side: bottom; */
-        }
+      table,
+      td,
+      th {
+        border: 1px solid black;
+        border-collapse: collapse;
+        text-align: center;
+        /* caption-side: bottom; */
+      }
     </style>
-</head>
-<body>
-    <h2> Table - 1 </h2>
+  </head>
+  <body>
+    <h2>Table - 1</h2>
     <table>
-        <caption> Learn colspan and rowspan </caption>
-        <tr>
-            <td colspan="4">1</td> <!-- span across multiple columns -->
-            <td>5</td>
-        </tr>
-        <tr>
-            <td>6</td>
-            <td rowspan="3">7</td> <!-- span across multiple rows -->
-            <td>8</td>
-            <td>9</td>
-            <td>10</td>
-        </tr>
-        <tr>
-            <td>11</td>
-            <td>13</td>
-            <td colspan="2" rowspan="3" >14</td> <!-- span across multiple rows and columns -->
-        </tr>
-        <tr>
-            <td>16</td>
-            <td>18</td>
-        </tr>
-        <tr>
-            <td>21</td>
-            <td>22</td>
-            <td>23</td>
-        </tr>
+      <caption>
+        Learn colspan and rowspan
+      </caption>
+      <tr>
+        <td colspan="4">1</td>
+        <!-- span across multiple columns -->
+        <td>5</td>
+      </tr>
+      <tr>
+        <td>6</td>
+        <td rowspan="3">7</td>
+        <!-- span across multiple rows -->
+        <td>8</td>
+        <td>9</td>
+        <td>10</td>
+      </tr>
+      <tr>
+        <td>11</td>
+        <td>13</td>
+        <td colspan="2" rowspan="3">14</td>
+        <!-- span across multiple rows and columns -->
+      </tr>
+      <tr>
+        <td>16</td>
+        <td>18</td>
+      </tr>
+      <tr>
+        <td>21</td>
+        <td>22</td>
+        <td>23</td>
+      </tr>
     </table>
 
-    <hr>
-    
-    <h2> Table - 2 : HW </h2>
+    <br><hr />
+
+    <h2>Table - 2 : HW</h2>
     <table>
-        <caption>diet plan</caption>
-        <tr>
-            <td rowspan="2"> State of health </td>
-            <td colspan="2"> fasting value </td>
-            <td> after eating </td>
-        </tr>
-        <tr>
-            <td> min </td>
-            <td> max</td>
-            <td> 2 hours after eating </td>
-        </tr>
-        <tr>
-            <td>healthy</td>
-            <td>70</td>
-            <td>100</td>
-            <td>less tha 140 </td>
-        </tr>
-        <tr>
-            <td>pre-diabetes</td>
-            <td>110</td>
-            <td>100</td>
-            <td>140 to 200</td>
-        </tr>
-        <tr>
-            <td>diabetes</td>
-            <td>126</td>
-            <td>N/A</td>
-            <td>more than 200</td>
-        </tr>
+      <caption>
+        diet plan
+      </caption>
+      <tr>
+        <td rowspan="2">State of health</td>
+        <td colspan="2">fasting value</td>
+        <td>after eating</td>
+      </tr>
+      <tr>
+        <td>min</td>
+        <td>max</td>
+        <td>2 hours after eating</td>
+      </tr>
+      <tr>
+        <td>healthy</td>
+        <td>70</td>
+        <td>100</td>
+        <td>less tha 140</td>
+      </tr>
+      <tr>
+        <td>pre-diabetes</td>
+        <td>110</td>
+        <td>100</td>
+        <td>140 to 200</td>
+      </tr>
+      <tr>
+        <td>diabetes</td>
+        <td>126</td>
+        <td>N/A</td>
+        <td>more than 200</td>
+      </tr>
     </table>
-    <br>
-    <hr>
 
-    <h2>Table - 3 : HW </h2>
+    <br /><hr />
+
+    <h2>Table - 3 : HW</h2>
 
     <table>
-        <caption>Time Table</caption>
+      <caption>
+        Time Table
+      </caption>
+      <thead>
+        <tr>
+          <th>Mon</th>
+          <th>Tue</th>
+          <th>Wed</th>
+          <th>Thu</th>
+          <th>Fri</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <th rowspan="6">Hours</th>
+          <td>Science</td>
+          <td>Maths</td>
+          <td>Science</td>
+          <td>Maths</td>
+          <td>Arts</td>
+        </tr>
+        <tr>
+          <td>Social</td>
+          <td>History</td>
+          <td>English</td>
+          <td>Social</td>
+          <td>Sports</td>
+        </tr>
+        <tr>
+          <th colspan="5">Lunch</th>
+        </tr>
+        <tr>
+          <td>Science</td>
+          <td>Maths</td>
+          <td>Science</td>
+          <td>Maths</td>
+          <td rowspan="2">Project</td>
+        </tr>
+        <tr>
+          <td>Social</td>
+          <td>History</td>
+          <td>English</td>
+          <td>Social</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <br><hr>
+
+    <!-- colgroup :- apply style in specific column or group of columns. -->
+
+    <h2>Table - 4 : HW - colgroup </h2>
+
+    <table>
+        <caption>colgroup</caption>
+        <colgroup>
+            <col span="1" style="background-color: aquamarine;">
+            <col >
+            <col span="1" style="background-color: bisque;">
+            <col style="visibility: collapse;">
+            <col span="2" style="background-color: blueviolet;">
+        </colgroup>
         <thead>
             <tr>
-                <th>Mon</th>
-                <th>Tue</th>
-                <th>Wed</th>
-                <th>Thu</th>
-                <th>Fri</th>
-            </tr>
+            <td>Col 1</td>
+            <td>Col 2</td>
+            <td>Col 3</td>
+            <td>Col 4</td>
+            <td>Col 5</td>
+            <td>Col 6</td>
+        </tr>
         </thead>
         <tbody>
             <tr>
-                <th rowspan="6">Hours</th>
-                <td>Science</td>
-                <td>Maths</td>
-                <td>Science</td>
-                <td>Maths</td>
-                <td>Arts</td>
+                <td>1</td>
+                <td>2</td>
+                <td>3</td>
+                <td>4</td>
+                <td>5</td>
+                <td>6</td>
             </tr>
             <tr>
-                <td>Social</td>
-                <td>History</td>
-                <td>English</td>
-                <td>Social</td>
-                <td>Sports</td>
+                <td>1</td>
+                <td>2</td>
+                <td>3</td>
+                <td>4</td>
+                <td>5</td>
+                <td>6</td>
             </tr>
             <tr>
-                <th colspan="5">Lunch</th>
+                <td>1</td>
+                <td>2</td>
+                <td>3</td>
+                <td>4</td>
+                <td>5</td>
+                <td>6</td>
             </tr>
             <tr>
-                <td>Science</td>
-                <td>Maths</td>
-                <td>Science</td>
-                <td>Maths</td>
-                <td rowspan="2">Project</td>
-            </tr>
-            <tr>
-                <td>Social</td>
-                <td>History</td>
-                <td>English</td>
-                <td>Social</td>
+                <td>1</td>
+                <td>2</td>
+                <td>3</td>
+                <td>4</td>
+                <td>5</td>
+                <td>6</td>
             </tr>
         </tbody>
     </table>
 
-</body>
+    <br><hr>
+
+    <h2>HW :- How to group and style rows. rowgroup exists or not ?</h2>
+    <!-- No, HTML does not have a <rowgroup> tag because rows are already grouped structurally in HTML markup. Unlike columns—which are split across different rows (<tr>) and need <colgroup> to tie them together—rows are naturally stacked sequentially, so HTML uses dedicated section elements instead. -->
+
+
+
+
+  </body>
 </html>
