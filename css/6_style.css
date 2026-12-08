@@ -1,0 +1,15 @@
+.max-height {
+    border: 1px solid #000000;
+    max-height: 80px;
+    margin: 50px;
+    overflow: scroll;
+    max-width:500px;
+}
+
+.min-height {
+    margin: 50px;
+    border: 1px solid black;
+    min-height: 50px;
+    width: 200px;
+    min-width: 600px;
+}

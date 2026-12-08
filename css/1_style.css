@@ -1,0 +1,33 @@
+
+        p {
+            color : red;
+        }
+        h2 {
+            color: blue;
+        }
+
+        .aqua {
+            color: aqua;
+        }
+        .brown {
+            color: brown;
+        }
+
+
+        #btn-1 {
+            color: red;
+        }
+        #btn-2 {
+            color: blueviolet;
+        }
+
+        button:hover  {
+            color: chartreuse;
+        }
+        .btn:hover {
+            color: aqua;
+        }
+        #btn-a:hover {
+            color: coral;
+        }
+    
