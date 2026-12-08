@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Selectors - element,class,id</title>
+
+    <style>
+        p {
+            color : red;
+        }
+        h2 {
+            color: blue;
+        }
+
+        .aqua {
+            color: aqua;
+        }
+        .brown {
+            color: brown;
+        }
+
+
+        #btn-1 {
+            color: red;
+        }
+        #btn-2 {
+            color: blueviolet;
+        }
+
+        button:hover  {
+            color: chartreuse;
+        }
+        .btn:hover {
+            color: aqua;
+        }
+        #btn-a:hover {
+            color: coral;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- element selector  -->
+    <p>abcd</p>
+    <p>def</p>
+    <p>ghi</p>
+
+    <h2>jkl</h2>
+    <h2>rst</h2>
+<hr>
+
+    <!-- class selector  -->
+
+    <p class="aqua">this is a para</p>
+    <p class="aqua">this is 2nd para</p>
+    <h2 class="brown">this is h2</h2>
+    <h3 class="brown">this is h2</h3>
+    <p class="brown">this is para 3rd</p>
+    <h3 class="aqua">this is h3 </h3>
+    <hr>
+
+    <!-- id selector  -->
+     <button id="btn-1">click here</button>
+     <button id="btn-2">click here too</button>
+    <hr>
+
+
+    <!-- pseudo-class selector  -->
+     <button class="btn" id="btn-a">button</button>
+<hr>
+
+</body>
+</html>
