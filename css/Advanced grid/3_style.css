@@ -1,0 +1,17 @@
+.container {
+    border: 1px solid black;
+    background-color: yellowgreen;
+    height: 700px;
+
+    display: grid;
+    gap: 10px;
+    color: white;
+
+    grid-template-columns: repeat(3, 1fr);
+    grid-auto-rows: minmax(100px, auto);
+}
+
+.box {
+    border: 1px solid black;
+    background-color: brown;
+}

@@ -1,0 +1,36 @@
+.container {
+    height: 700px;
+    width: 505px;
+
+    background-color: aquamarine;
+    border: 1px solid red;
+
+    display: grid;
+    gap: 5px;
+
+    grid-template-columns: 100px 400px;
+    grid-template-rows: 30px 1fr 30px;
+
+    grid-template-areas: 
+    "hd hd"
+    "side main"
+    "ft ft";
+}
+
+.box {
+    border: 1px solid black;
+    background-color: antiquewhite;
+}
+
+#box1 {
+    grid-area: hd;
+}
+#box2 {
+    grid-area: side;
+}
+#box3 {
+    grid-area: main;
+}
+#box4 {
+    grid-area: ft;
+}
