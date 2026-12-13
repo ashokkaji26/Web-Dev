@@ -1,0 +1,33 @@
+.container {
+    height: 500px;
+    width: 500px;
+    background-color: goldenrod;
+    border: 2px solid red;
+
+    display: flex;
+}
+
+.box {
+    height: 150px;
+    width: 150px;
+    margin: 20px;
+    border: 2px solid black;
+    background-color: aquamarine;
+
+    /* No, you cannot write two separate transition declarations in the same CSS rule, because the second line will overwrite the first one. Instead, combine both properties into a single transition statement separated by a comma. */
+
+    /* transition: background-color 2s ease 3s;
+    transition: transform 2s ease 1s; */
+
+    /* transition: all 2s ease 1s; */
+
+    transition: background-color 2s ease 1s,
+                transform 3s ease 1s;
+    
+
+}
+
+.box:hover {
+    transform: rotate(45deg);
+    background-color: brown;
+}

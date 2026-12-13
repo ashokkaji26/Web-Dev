@@ -1,0 +1,49 @@
+.container {
+    width: 100%;
+    height: 215px;
+    background-color: yellow;
+    border: 2px solid red;
+}
+
+.box {
+    height: 212px;
+    width: 212px;
+    border: 2px solid green;
+    background-color: aquamarine;
+
+    animation-name: myanimation;
+    animation-duration: 3s;
+    animation-delay: 1s;
+    animation-iteration-count: 5;
+    animation-timing-function: linear;
+}
+
+/* @keyframes kaji {
+    from {
+        width: 212px;
+    }
+    to {
+        width: 800px;
+    }
+} */
+
+@keyframes myanimation {
+    0% {
+        width: 212px;
+        background-color: orange;
+    }
+    50% {
+        width: 50%;
+        background-color: white;
+    }
+    100% {
+        width: 100%;
+        background-color: green;
+    }
+}
+
+/* Yes, in CSS @keyframes, 0% and 50% represent the percentage of the total animation duration (time) that has elapsed.
+For example, if you set animation-duration: 4s; on an element:
+• 0% happens at 0 seconds (the very start).
+• 50% happens at 2 seconds (halfway through).
+• 100% happens at 4 seconds (the very end). */
